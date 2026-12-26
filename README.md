@@ -1,129 +1,40 @@
-<!-- Animated -->
-
-<!-- =========================
-        NEON GLOW HEADER
-========================= -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00F7FF&height=220&section=header&text=Chandan%20Kumar&fontSize=45&fontColor=00F7FF&animation=fadeIn&fontAlignY=40&desc=AI%20ML%20Engineer%20%7C%20Python%20Developer&descColor=00F7FF&descAlignY=65" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+%26+Machine+Learning;Deep+Learning+Enthusiast;Building+Smart+AI+Solutions;Always+Learning+%F0%9F%9A%80" />
-</p>
-
-<!-- Typing Animation -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=00F7FF&center=true&vCenter=true&width=1000&lines=Hi!+👋+I'm+Chandan+Kumar;A+passionate+B.Tech+Computer+Science+(AI%2FML)+Engineer;AI%2FML+Enthusiast+🤖;Passionate+Developer+🚀" />
-</p>
-
----
-
----
-
-# 🤖 AI / ML 
-
-<p align="center">
-  <img src="https://media.giphy.com/media/LMcB8XospGZO8UQq87/giphy.gif" width="300"/>
-</p>
-
-<p align="center">
-  <b>Building intelligent systems that learn, adapt, and evolve 🚀</b>
-</p>
-
-<p align="center">
-  🧠 Machine Learning | Deep Learning | Artificial Intelligence | Natural Language Processing | Large Language Model | RAG
-</p>
-
 <div align="center">
-  
-[![GitHub followers](https://img.shields.io/github/followers/ChandanGhub?style=for-the-badge&color=blue&logo=github)](https://github.com/ChandanGhub)
-
+  <h1>Chandan Kumar</h1>
+  <p>B.Tech CSE (AI & ML) · Building RAG systems, LangGraph agents & ML apps</p>
+  <p>
+    <a href="https://www.linkedin.com/in/chandan1500">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+    </a>
+    <a href="mailto:ck87892415@gmail.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=ChandanGhub&color=00F7FF&style=flat-square&label=Views" />
+  </p>
 </div>
 
 ---
 
-# 🧠 About Me
-
-- 🎓 B.Tech Computer Science (AI/ML) Engineer  
-- 🤖 AI & Machine Learning Enthusiast  
-- 💻 Passionate Developer  
-- 🚀 Exploring New Technologies & Open Source  
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ChandanGhub/ChandanGhub/main/github-metrics.svg" alt="ChandanGhub Isometric Metrics" width="100%" />
+</div>
 
 ---
 
-# ⚡ Tech Stack
+### ⚡ Tech Stack
 
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn,js,html,css,react,nodejs,mongodb,mysql,git,github,vscode&theme=dark" />
-
-</p>
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
- <img src="https://github-readme-streak-stats.herokuapp.com?user=ChandanGhub&theme=tokyonight&hide_border=true" width="48%" />
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandanGhub&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-
- </p>
-
-<p align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=ChandanGhub&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,react,mongodb,mysql,git&theme=dark" alt="Tech Stack Icons" />
+  <br />
+  <br />
+  <img src="https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logoColor=00F7FF&labelColor=161b22&color=00F7FF" alt="LangGraph" />
+</div>
 
 ---
 
-# 🏆 GitHub Trophies
+### Featured Projects
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ChandanGhub&theme=tokyonight&no-frame=true&row=1&column=7" />
-</p>
-
----
-
-
-
-# 🐍 Contribution Snake (Live Animation)
-
-![snake dark](https://github.com/ChandanGhub/ChandanGhub/blob/output/snake.svg)
-
-# 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph-sigma-mauve.vercel.app/graph?username=ChandanGhub&theme=tokyo-night&hide_border=true"
-    width="98%" alt="GitHub Activity Graph" />
-</p>
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/ChandanGhub">
-  <img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="https://linkedin.com/in/chandan1500">
-  <img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-<a href="mailto:chandankr03@yahoo.com">
-  <img src="https://skillicons.dev/icons?i=gmail" />
-</a>
-
-</p>
-
----
-
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:8A2BE2&height=120&section=footer"/>
-</p>
+| Project | Focus |
+| :--- | :--- |
+| [**DeepReader_AI**](https://github.com/ChandanGhub/DeepReader_AI) | Document intelligence & RAG with LangGraph |
+| [**RAG_project**](https://github.com/ChandanGhub/RAG_project) | Hybrid retrieval pipeline for document Q&A |
+| [**public_ML_web_app**](https://github.com/ChandanGhub/public_ML_web_app) | Disease prediction ML web app |
