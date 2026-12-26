@@ -11,6 +11,7 @@ on:
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     permissions:
       contents: write
     steps:
@@ -40,10 +41,10 @@ jobs:
 
           # Coding Habits (by hour and day of week)
           plugin_habits: yes
-          plugin_habits_from: 200
+          plugin_habits_from: 50
           plugin_habits_days: 14
           plugin_habits_facts: yes
           plugin_habits_charts: yes
 
           # Lines of Code & Commits
-          plugin_lines: yes
+          plugin_lines: no
