@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Chandan Kumar</h1>
-  <p>B.Tech CSE (AI & ML) · Building RAG systems, LangGraph agents & ML apps</p>
+  <p>B.Tech CSE (AI &amp; ML) · Building RAG systems, LangGraph agents &amp; ML apps</p>
   <p>
     <a href="https://www.linkedin.com/in/chandan1500">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
@@ -35,6 +35,6 @@
 
 | Project | Focus |
 | :--- | :--- |
-| [**DeepReader_AI**](https://github.com/ChandanGhub/DeepReader_AI) | Document intelligence & RAG with LangGraph |
-| [**RAG_project**](https://github.com/ChandanGhub/RAG_project) | Hybrid retrieval pipeline for document Q&A |
+| [**DeepReader_AI**](https://github.com/ChandanGhub/DeepReader_AI) | Document intelligence &amp; RAG with LangGraph |
+| [**RAG_project**](https://github.com/ChandanGhub/RAG_project) | Hybrid retrieval pipeline for document Q&amp;A |
 | [**public_ML_web_app**](https://github.com/ChandanGhub/public_ML_web_app) | Disease prediction ML web app |
