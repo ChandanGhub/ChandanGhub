@@ -30,23 +30,10 @@
 ## 🛠️ Tech Stack
 
 <div align="center">
-
-**AI / ML & Data**  
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB)
-![PyTorch](https://img.shields.io/badge/PyTorch-161B22?style=flat-square&logo=pytorch&logoColor=EE4C2C)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-161B22?style=flat-square&logo=tensorflow&logoColor=FF6F00)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-161B22?style=flat-square&logo=scikit-learn&logoColor=F7931E)
-![OpenCV](https://img.shields.io/badge/OpenCV-161B22?style=flat-square&logo=opencv&logoColor=5C3EE8)
-![LangGraph](https://img.shields.io/badge/LangGraph-161B22?style=flat-square&logo=langchain&logoColor=2DD4BF)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-161B22?style=flat-square&logo=databricks&logoColor=FF6F61)
-
-**Full-Stack & Databases**  
-![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933)
-![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248)
-![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1)
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032)
-
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,react,nodejs,mongodb,mysql,git&theme=dark" alt="Tech Stack" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/LangGraph-161B22?style=flat-square&logo=langchain&logoColor=2DD4BF" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/ChromaDB-161B22?style=flat-square&logo=databricks&logoColor=FF6F61" alt="ChromaDB" />
 </div>
 
 ---
@@ -54,12 +41,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ChandanGhub&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=ChandanGhub&theme=github-dark-blue&hide_border=true" height="165" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandanGhub&layout=compact&theme=github_dark&hide_border=true&hide=jupyter%20notebook" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=ChandanGhub&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
