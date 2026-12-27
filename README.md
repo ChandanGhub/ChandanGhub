@@ -12,6 +12,9 @@
     </a>
     <a href="https://github.com/ChandanGhub">
       <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
+      <a href="https://chandanghub.github.io">
+      <img src="https://img.shields.io/badge/Portfolio-1F6FEB?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    </a>
     </a>
     <img src="https://komarev.com/ghpvc/?username=ChandanGhub&style=flat&color=0e75b6" alt="Profile Views" />
   </p>
