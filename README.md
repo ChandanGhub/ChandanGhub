@@ -47,6 +47,10 @@
 </p>
 
 <p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ChandanGhub&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/ChandanGhub/ChandanGhub/output/snake-dark.svg" alt="Contribution Snake" width="100%" />
 </p>
 
