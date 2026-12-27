@@ -26,7 +26,9 @@ jobs:
           config_timezone: Asia/Kolkata
           config_padding: 0, 8%
           config_display: large
-          config_twemoji: yes
+          config_twemoji: no
+          config_emojis: no
+          config_output: svg
 
           # 3D Isometric Contribution Calendar
           plugin_isocalendar: yes
