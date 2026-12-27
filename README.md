@@ -30,6 +30,8 @@
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ChandanGhub&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F7FF&icon_color=00F7FF" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChandanGhub&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F7FF" height="165" alt="Top Languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=ChandanGhub&theme=tokyonight&hide_border=true&background=0d1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF" alt="GitHub Streak" />
 </div>
 
 ---
