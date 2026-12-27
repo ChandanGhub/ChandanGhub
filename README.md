@@ -46,6 +46,10 @@
   <img src="https://streak-stats.demolab.com?user=ChandanGhub&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ChandanGhub/ChandanGhub/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</p>
+
 ---
 
 ## 📫 Connect With Me
