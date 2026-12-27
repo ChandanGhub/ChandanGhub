@@ -17,7 +17,7 @@
   </p>
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 ## 🚀 Featured Projects
 
@@ -27,7 +27,7 @@
 | **[RAG_project](https://github.com/ChandanGhub/RAG_project)** | Agentic RAG chatbot powered by a LangGraph StateGraph and tool-calling backend. | `LangGraph` `Python` `LLMs` |
 | **[public_ML_web_app](https://github.com/ChandanGhub/public_ML_web_app)** | End-to-end machine learning web application built for interactive model inference. | `Python` `Scikit-Learn` `Web` |
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 ## 🛠️ Tech Stack
 
@@ -38,7 +38,7 @@
   <img src="https://img.shields.io/badge/ChromaDB-161B22?style=flat&logo=databricks&logoColor=FF6F61" alt="ChromaDB" />
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 ## 📊 GitHub Stats
 
@@ -54,7 +54,7 @@
   <img src="https://raw.githubusercontent.com/ChandanGhub/ChandanGhub/output/snake-dark.svg" alt="Contribution Snake" width="100%" />
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 ## 📫 Connect With Me
 
