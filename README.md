@@ -6,12 +6,12 @@
 
   <p>
     <a href="https://linkedin.com/in/chandan1500">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://github.com/ChandanGhub">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=ChandanGhub&style=for-the-badge&color=0e75b6" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=ChandanGhub&style=flat&color=0e75b6" alt="Profile Views" />
   </p>
 </div>
 
@@ -32,8 +32,8 @@
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,react,nodejs,mongodb,mysql,git&theme=dark" alt="Tech Stack" />
   <br /><br />
-  <img src="https://img.shields.io/badge/LangGraph-161B22?style=flat-square&logo=langchain&logoColor=2DD4BF" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/ChromaDB-161B22?style=flat-square&logo=databricks&logoColor=FF6F61" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/LangGraph-161B22?style=flat&logo=langchain&logoColor=2DD4BF" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/ChromaDB-161B22?style=flat&logo=databricks&logoColor=FF6F61" alt="ChromaDB" />
 </div>
 
 ---
@@ -50,9 +50,9 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/chandan1500">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:chandankr03@yahoo.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
