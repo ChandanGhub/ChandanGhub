@@ -47,7 +47,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ChandanGhub/ChandanGhub/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/ChandanGhub/ChandanGhub/output/snake-dark.svg" alt="Contribution Snake" width="100%" />
 </p>
 
 ---
