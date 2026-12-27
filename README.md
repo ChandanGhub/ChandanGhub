@@ -2,7 +2,9 @@
   <img src="assets/hero-banner.png" alt="Chandan Kumar - AI & ML Engineer" width="100%" />
 
   <h1>Hi, I'm Chandan Kumar 👋</h1>
-  <p><strong>AI & ML Engineer building intelligent RAG systems, LangGraph agents, and full-stack ML applications.</strong></p>
+  <a href="https://github.com/ChandanGhub">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=AI+%26+ML+Engineer;Building+Intelligent+RAG+Systems+%26+LangGraph+Agents;Full-Stack+ML+Applications+with+Python+%26+PyTorch" alt="Typing SVG" />
+  </a>
 
   <p>
     <a href="https://linkedin.com/in/chandan1500">
@@ -55,4 +57,5 @@
   <a href="mailto:chandankr03@yahoo.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1f6feb,100:58a6ff&height=100&section=footer&animation=twinkling" width="100%" />
 </p>
